@@ -1,0 +1,19 @@
+{
+ "complete": {
+  "android": {
+   "sha256": "f625abd832a9a6bf856b9994dcff3793d91ee4f307a2c808041a27213b1c57c7",
+   "taille": 27933240,
+   "url": "https://mattjeanlouis.github.io/cavale-maj/v/0.0.5/Cavale-0.0.5-android.apk"
+  },
+  "date": "2026-12-07",
+  "notes": [
+   "Les nouvelles versions arrivent maintenant dans le jeu : plus d'appli à réinstaller.",
+   "Sur l'accueil, NOUVELLE VERSION PRÊTE : touche RELANCER, le jeu revient tout seul, à jour.",
+   "Jamais pendant une course. Ignorée, elle se pose au lancement suivant."
+  ],
+  "page": "https://mattjeanlouis.github.io/cavale-maj/",
+  "version": "0.0.5"
+ },
+ "jeu": "cavale",
+ "legere": null
+}
