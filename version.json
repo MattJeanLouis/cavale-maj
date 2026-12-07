@@ -15,5 +15,26 @@
   "version": "0.0.5"
  },
  "jeu": "cavale",
- "legere": null
+ "legere": {
+  "base": "0.0.5",
+  "date": "2026-12-07",
+  "manifeste": "https://mattjeanlouis.github.io/cavale-maj/v/0.0.6/Cavale-0.0.6-maj.json",
+  "notes": [
+   "Le premier quartier : LES TERRASSES. Sur l'accueil, TAXI, BALADE ou FUITE.",
+   "TAXI : un service de 16 h à 22 h. Les clients font signe, le compteur tourne, les pourboires tombent.",
+   "La flèche et la mini-carte montrent le chemin. L'argent est en haut, en grand.",
+   "Des sauts (chantier, quai, toit du parking) et des figures en l'air qui rapportent.",
+   "Une station pour le plein, un atelier pour réparer en passant. Panne sèche : on roule au ralenti.",
+   "BALADE : le quartier sans horloge. FUITE : la route d'avant."
+  ],
+  "paquets": {
+   "android": {
+    "sha256": "e6683d033eee5f465f538763bcd427f34eec56789f02ec6c270ce14a3c297ce5",
+    "taille": 1813744,
+    "url": "https://mattjeanlouis.github.io/cavale-maj/v/0.0.6/Cavale-0.0.6-android.pck"
+   }
+  },
+  "signature": "https://mattjeanlouis.github.io/cavale-maj/v/0.0.6/Cavale-0.0.6-maj.sig",
+  "version": "0.0.6"
+ }
 }
